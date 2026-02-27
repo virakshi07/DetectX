@@ -1,0 +1,30 @@
+POST /complaints
+Description: Create new road damage complaint
+
+Request:
+  image_url: string
+  latitude: float
+  longitude: float
+
+Response:
+  id: uuid
+  status: string
+  severity: float|null
+  confidence: float|null
+  department: string|null
+
+
+GET /complaints
+Description: List all complaints
+
+Response:
+  complaints:
+    - id: uuid
+      image_url: string
+      latitude: float
+      longitude: float
+      status: string
+      severity: float|null
+      confidence: float|null
+      department: string|null
+      created_at: timestamp
